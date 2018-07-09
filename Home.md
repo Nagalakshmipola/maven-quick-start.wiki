@@ -21,12 +21,6 @@ git push --set-upstream origin <branch name>
 OR
 git push -u origin <branch name>
 
-git clone https://github.com/Nagalakshmipola/maven-quick-start.git
-git status --  shows if any unchecked files exists in local
-git add <filename>
-
-git reset HEAD <filename>  -- to delete the lastl added file
-
 git checkout master
 git remote update
 git pull
